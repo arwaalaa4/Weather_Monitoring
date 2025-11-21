@@ -1,0 +1,22 @@
+--cpu Cortex-M3
+"bme_test\main.o"
+"bme_test\stm32f1xx_it.o"
+"bme_test\stm32f1xx_hal_msp.o"
+"bme_test\bme280.o"
+"bme_test\stm32f1xx_hal_gpio_ex.o"
+"bme_test\stm32f1xx_hal_i2c.o"
+"bme_test\stm32f1xx_hal.o"
+"bme_test\stm32f1xx_hal_rcc.o"
+"bme_test\stm32f1xx_hal_rcc_ex.o"
+"bme_test\stm32f1xx_hal_gpio.o"
+"bme_test\stm32f1xx_hal_dma.o"
+"bme_test\stm32f1xx_hal_cortex.o"
+"bme_test\stm32f1xx_hal_pwr.o"
+"bme_test\stm32f1xx_hal_flash.o"
+"bme_test\stm32f1xx_hal_flash_ex.o"
+"bme_test\stm32f1xx_hal_exti.o"
+"bme_test\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "bme_test\bme_test.sct"
+--entry=Reset_Handler --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "bme_test.map" -o bme_test\bme_test.axf
