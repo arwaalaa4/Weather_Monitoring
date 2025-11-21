@@ -110,7 +110,13 @@ int main(void)
   while (1)
   {
     /* USER CODE END WHILE */
+// Read sensor data
+		float temp = bme280_get_temperature();
+		float pressure = bme280_get_pressure();
+		float h = bme280_get_humidity();
 
+
+		HAL_Delay(500);
     /* USER CODE BEGIN 3 */
   }
   /* USER CODE END 3 */
